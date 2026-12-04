@@ -1,0 +1,30 @@
+name: Update my live GitHub dashboard
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Install image renderer
+        run: pip install Pillow
+      - name: Render my dashboard
+        env:
+          GH_USERNAME: SeoJunHoX
+          GH_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
+        run: python3 scripts/update_dashboard.py
+      - name: Commit updated image
+        run: |
+          if git diff --quiet; then echo "No dashboard changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/dashboard.png
+          git commit -m "chore: update SeoJunHoX live GitHub dashboard"
+          git push

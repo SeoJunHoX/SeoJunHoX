@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#020707"/><stop offset=".48" stop-color="#07110e"/><stop offset="1" stop-color="#020504"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0b1713" stop-opacity=".97"/><stop offset="1" stop-color="#020706" stop-opacity=".98"/></linearGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4fff9"/><stop offset=".25" stop-color="#8caaa1"/><stop offset=".55" stop-color="#f2fff8"/><stop offset="1" stop-color="#49685e"/></linearGradient>
+ <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#70ffbd"/><stop offset=".5" stop-color="#10ff69"/><stop offset="1" stop-color="#00a66a"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#14ff70" stop-opacity=".38"/><stop offset=".55" stop-color="#08a64f" stop-opacity=".12"/><stop offset="1" stop-color="#001009" stop-opacity="0"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="15"/></filter>
+ <pattern id="stars" width="137" height="91" patternUnits="userSpaceOnUse"><circle cx="11" cy="13" r="1" fill="#d8fff0" opacity=".8"/><circle cx="79" cy="44" r=".8" fill="#d8fff0" opacity=".55"/><circle cx="119" cy="72" r="1" fill="#d8fff0" opacity=".7"/></pattern>
+ <pattern id="scan" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 4.5H5" stroke="#c8ffe0" stroke-opacity=".025"/></pattern>
+</defs>
+<rect width="1536" height="1024" fill="url(#bg)"/><rect width="1536" height="1024" fill="url(#stars)"/><rect width="1536" height="1024" fill="url(#scan)"/>
+<!-- cinematic header atmosphere -->
+<ellipse cx="770" cy="210" rx="700" ry="280" fill="url(#aura)"/>
+<path d="M0 300Q120 210 205 285T390 280Q500 350 600 285T800 300Q940 225 1040 285T1260 260Q1410 190 1536 285V402H0Z" fill="#0b1915" opacity=".58"/>
+<path d="M0 315Q80 275 140 320T250 315L300 375H0M1536 290Q1450 260 1390 320T1280 318L1235 380H1536" fill="#182521" opacity=".7"/>
+<!-- left hooded developer silhouette -->
+<path d="M20 380L34 240Q48 140 120 88L180 58L236 90Q290 160 302 250L330 380Z" fill="#020606" stroke="#283b35" stroke-width="3"/>
+<path d="M75 177Q90 84 180 65Q257 93 269 185L240 265L100 260Z" fill="#020505" stroke="#52665e" stroke-width="3"/>
+<path d="M112 168Q142 99 193 105Q234 117 244 176L217 228L142 230Z" fill="#101916"/>
+<path d="M125 178Q175 135 230 178L216 239L142 244Z" fill="#020706"/>
+<path d="M68 280Q180 230 285 285L332 400H0Z" fill="#030807"/>
+<g fill="#879d94" opacity=".85" transform="translate(144 194)"><rect x="0" y="0" width="62" height="66" rx="10"/><rect x="-10" y="20" width="9" height="39" rx="4"/><rect x="63" y="20" width="9" height="39" rx="4"/><rect x="14" y="61" width="10" height="31" rx="5"/><rect x="39" y="61" width="10" height="31" rx="5"/><path d="M10 4L0 -10M52 4L62 -10" stroke="#879d94" stroke-width="6"/></g>
+<!-- right Android guardian -->
+<g transform="translate(1250 55)">
+ <path d="M50 145Q55 30 160 8Q266 30 273 145L256 248H67Z" fill="#101a18" stroke="#8ba39a" stroke-width="4"/>
+ <path d="M66 129Q79 36 160 28Q243 36 258 129L235 169H89Z" fill="url(#metal)" opacity=".55"/>
+ <path d="M91 120L121 101L139 135L112 150Z" fill="#72ff9d" filter="url(#glow)"/><path d="M188 135L207 101L235 120L214 150Z" fill="#72ff9d" filter="url(#glow)"/>
+ <path d="M155 9L164 -20L176 -18L177 12" stroke="#a6c1b6" stroke-width="7" stroke-linecap="round"/>
+ <path d="M70 180L18 278L45 330L112 250M252 180L306 278L281 330L215 250" fill="#101a18" stroke="#728c81" stroke-width="5"/>
+ <path d="M90 255L72 360H245L225 255Z" fill="#0a1411" stroke="#536e62" stroke-width="4"/>
+</g>
+<!-- header text -->
+<path d="M31 24V52M31 24H37M1505 24V52M1499 24H1505" stroke="#4cff9b" stroke-width="2"/>
+<text x="58" y="35" fill="#d6e2dc" font-family="monospace" font-size="15" letter-spacing="3">OPEN SOURCE / ANDROID DEVELOPMENT</text>
+<text x="1478" y="35" text-anchor="end" fill="#d6e2dc" font-family="monospace" font-size="15" letter-spacing="2">{ AOSP • KERNEL • ROMs }</text>
+<text x="768" y="176" text-anchor="middle" fill="url(#metal)" stroke="#c8fff0" stroke-opacity=".4" stroke-width="1" font-family="Arial,sans-serif" font-size="112" font-weight="900" font-style="italic" letter-spacing="1" filter="url(#glow)">SeoJunHoX</text>
+<text x="768" y="218" text-anchor="middle" fill="#effff7" font-family="Arial,sans-serif" font-size="24" font-weight="bold" letter-spacing="8">ANDROID CUSTOM ROM DEVELOPMENT</text>
+<text x="768" y="260" text-anchor="middle" fill="#d1e7dc" font-family="Arial,sans-serif" font-size="18" font-style="italic" letter-spacing="5">Build  •  Modify  •  Optimize  •  Repeat</text>
+<path d="M352 274H1184M352 274l-28 -9h-90M1184 274l28 -9h90" stroke="#39ff8e" stroke-width="2" filter="url(#glow)"/>
+<!-- stat cards: one continuous row -->
+<g id="stats">
+<path d="M61 316H243L256 329V379L243 392H61L49 379V329Z" fill="url(#panel)" stroke="#6ce9c0" stroke-opacity=".78" stroke-width="1.2"/>
+<text x="75" y="365" fill="#8affd0" font-family="Arial" font-size="30">▤</text>
+<text x="115" y="344" fill="#e6f3ec" font-family="Arial" font-size="14">REPOSITORIES</text>
+<text x="115" y="373" fill="#ffffff" font-family="Arial" font-size="23" font-weight="bold">70+</text><path d="M268 316H450L463 329V379L450 392H268L256 379V329Z" fill="url(#panel)" stroke="#6ce9c0" stroke-opacity=".78" stroke-width="1.2"/>
+<text x="282" y="365" fill="#8affd0" font-family="Arial" font-size="30">☆</text>
+<text x="322" y="344" fill="#e6f3ec" font-family="Arial" font-size="14">STARS</text>
+<text x="322" y="373" fill="#ffffff" font-family="Arial" font-size="23" font-weight="bold">1.2k+</text><path d="M475 316H657L670 329V379L657 392H475L463 379V329Z" fill="url(#panel)" stroke="#6ce9c0" stroke-opacity=".78" stroke-width="1.2"/>
+<text x="489" y="365" fill="#8affd0" font-family="Arial" font-size="30">♧</text>
+<text x="529" y="344" fill="#e6f3ec" font-family="Arial" font-size="14">FORKS</text>
+<text x="529" y="373" fill="#ffffff" font-family="Arial" font-size="23" font-weight="bold">300+</text><path d="M682 316H864L877 329V379L864 392H682L670 379V329Z" fill="url(#panel)" stroke="#6ce9c0" stroke-opacity=".78" stroke-width="1.2"/>
+<text x="696" y="365" fill="#8affd0" font-family="Arial" font-size="30">◷</text>
+<text x="736" y="344" fill="#e6f3ec" font-family="Arial" font-size="14">COMMITS</text>
+<text x="736" y="373" fill="#ffffff" font-family="Arial" font-size="23" font-weight="bold">12k+</text><path d="M889 316H1071L1084 329V379L1071 392H889L877 379V329Z" fill="url(#panel)" stroke="#6ce9c0" stroke-opacity=".78" stroke-width="1.2"/>
+<text x="903" y="365" fill="#8affd0" font-family="Arial" font-size="30">♙</text>
+<text x="943" y="344" fill="#e6f3ec" font-family="Arial" font-size="14">CONTRIBUTORS</text>
+<text x="943" y="373" fill="#ffffff" font-family="Arial" font-size="23" font-weight="bold">150+</text><path d="M1096 316H1278L1291 329V379L1278 392H1096L1084 379V329Z" fill="url(#panel)" stroke="#6ce9c0" stroke-opacity=".78" stroke-width="1.2"/>
+<text x="1110" y="365" fill="#8affd0" font-family="Arial" font-size="30">⇄</text>
+<text x="1150" y="344" fill="#e6f3ec" font-family="Arial" font-size="14">PULL REQUESTS</text>
+<text x="1150" y="373" fill="#ffffff" font-family="Arial" font-size="23" font-weight="bold">1.4k+</text><path d="M1303 316H1485L1498 329V379L1485 392H1303L1291 379V329Z" fill="url(#panel)" stroke="#6ce9c0" stroke-opacity=".78" stroke-width="1.2"/>
+<text x="1317" y="365" fill="#8affd0" font-family="Arial" font-size="30">ⓘ</text>
+<text x="1357" y="344" fill="#e6f3ec" font-family="Arial" font-size="14">ISSUES</text>
+<text x="1357" y="373" fill="#ffffff" font-family="Arial" font-size="23" font-weight="bold">500+</text></g>
+<path d="M0 405H1536" stroke="#43ff99" stroke-width="2" filter="url(#glow)"/>
+<!-- main middle row -->
+<path d="M64 425H510L532 447V663L510 685H64L44 663V447Z" fill="url(#panel)" stroke="#58dca5" stroke-opacity=".8"/>
+<text x="96" y="469" fill="#74ffbd" font-size="28">‹/›</text><text x="147" y="469" fill="#f4fff8" font-family="Arial" font-size="25" font-weight="bold">About Me</text>
+<text x="78" y="520" fill="#e2eee7" font-family="Arial" font-size="19">Independent Android Custom ROM Developer,</text>
+<text x="78" y="550" fill="#e2eee7" font-family="Arial" font-size="19">focused on building, modifying, and optimizing</text>
+<text x="78" y="580" fill="#e2eee7" font-family="Arial" font-size="19">Android software.</text>
+<text x="78" y="623" fill="#e2eee7" font-family="Arial" font-size="19">Pushing the limits of Android, one commit at a time.</text>
+<text x="78" y="665" fill="#68ff9e" font-family="cursive" font-size="30" font-style="italic">SeoJunHoX</text>
+<!-- central glowing Android -->
+<ellipse cx="768" cy="552" rx="245" ry="190" fill="url(#aura)"/>
+<circle cx="768" cy="550" r="145" fill="none" stroke="#25ff78" stroke-opacity=".38" stroke-width="2"/>
+<circle cx="768" cy="550" r="127" fill="none" stroke="#5bffb0" stroke-opacity=".5" stroke-dasharray="4 8" stroke-width="2"/>
+<ellipse cx="768" cy="550" rx="178" ry="63" transform="rotate(-25 768 550)" fill="none" stroke="#24ff7d" stroke-width="3" filter="url(#glow)"/>
+<ellipse cx="768" cy="550" rx="178" ry="63" transform="rotate(25 768 550)" fill="none" stroke="#00d977" stroke-width="2"/>
+<g filter="url(#glow)" stroke="#baffd7" stroke-width="5" fill="url(#metal)">
+ <path d="M721 452L701 422M815 452L835 422" stroke-linecap="round" fill="none"/>
+ <rect x="691" y="450" width="154" height="150" rx="44"/>
+ <rect x="664" y="478" width="23" height="100" rx="11"/><rect x="849" y="478" width="23" height="100" rx="11"/>
+ <rect x="716" y="590" width="25" height="76" rx="12"/><rect x="795" y="590" width="25" height="76" rx="12"/>
+ <circle cx="735" cy="492" r="8" fill="#0b2016" stroke="none"/><circle cx="801" cy="492" r="8" fill="#0b2016" stroke="none"/>
+</g>
+<path d="M604 678H932" stroke="#22ff83" stroke-width="3" filter="url(#glow)"/>
+<!-- right focus panel -->
+<path d="M1026 425H1472L1492 447V663L1472 685H1026L1004 663V447Z" fill="url(#panel)" stroke="#58dca5" stroke-opacity=".8"/>
+<text x="1040" y="469" fill="#75ff9e" font-size="27">⚙</text><text x="1085" y="469" fill="#f4fff8" font-family="Arial" font-size="25" font-weight="bold">Development Focus</text>
+<text x="1043" y="515" fill="#6cff91" font-family="Arial" font-size="21">☑</text><text x="1080" y="515" fill="#e2eee7" font-family="Arial" font-size="18">Android Custom ROM Development</text><text x="1043" y="544" fill="#6cff91" font-family="Arial" font-size="21">☑</text><text x="1080" y="544" fill="#e2eee7" font-family="Arial" font-size="18">AOSP &amp; Device Trees</text><text x="1043" y="573" fill="#6cff91" font-family="Arial" font-size="21">☑</text><text x="1080" y="573" fill="#e2eee7" font-family="Arial" font-size="18">Linux Kernel Development</text><text x="1043" y="602" fill="#6cff91" font-family="Arial" font-size="21">☑</text><text x="1080" y="602" fill="#e2eee7" font-family="Arial" font-size="18">Android Framework &amp; SystemUI</text><text x="1043" y="631" fill="#6cff91" font-family="Arial" font-size="21">☑</text><text x="1080" y="631" fill="#e2eee7" font-family="Arial" font-size="18">Performance &amp; Battery Optimization</text><text x="1043" y="660" fill="#6cff91" font-family="Arial" font-size="21">☑</text><text x="1080" y="660" fill="#e2eee7" font-family="Arial" font-size="18">Bug Fixes &amp; Stability Improvements</text><!-- bottom dashboard cards -->
+<path d="M64 710H548L566 728V875L548 893H64L44 875V728Z" fill="url(#panel)" stroke="#58dca5" stroke-opacity=".8"/>
+<text x="80" y="750" fill="#6cff9e" font-size="28">▥</text><text x="126" y="750" fill="#f4fff8" font-family="Arial" font-size="23" font-weight="bold">GitHub Stats</text>
+<g fill="#e8fff2" font-family="Arial"><text x="90" y="800" font-size="14">Total Commits</text><text x="90" y="836" font-size="29" font-weight="bold">12k+</text><text x="245" y="800" font-size="14">Total PRs</text><text x="245" y="836" font-size="29" font-weight="bold">1.4k+</text><text x="405" y="800" font-size="14">Total Issues</text><text x="405" y="836" font-size="29" font-weight="bold">500+</text></g>
+<path d="M72 858L92 850L110 863L128 824L147 853L165 839L183 862L202 829L220 856L238 843L257 860L276 820L295 856L314 842L333 860L352 829L370 857L390 837L408 858L430 825L448 856L468 842L488 859L510 823L536 856" fill="none" stroke="#2aff82" stroke-width="2" filter="url(#glow)"/>
+<path d="M608 710H916L936 730V875L916 893H608L586 875V730Z" fill="url(#panel)" stroke="#58dca5" stroke-opacity=".8"/>
+<text x="622" y="750" fill="#74ffbd" font-size="26">‹/›</text><text x="666" y="750" fill="#f4fff8" font-family="Arial" font-size="23" font-weight="bold">Top Languages</text>
+<circle cx="704" cy="820" r="55" fill="none" stroke="#24d88b" stroke-width="19"/><circle cx="704" cy="820" r="55" fill="none" stroke="#4fbbff" stroke-width="19" stroke-dasharray="95 251" transform="rotate(-90 704 820)"/><circle cx="704" cy="820" r="55" fill="none" stroke="#edb34b" stroke-width="19" stroke-dasharray="54 292" stroke-dashoffset="-95" transform="rotate(-90 704 820)"/>
+<g fill="#e8fff2" font-family="Arial" font-size="16"><text x="790" y="790">Kotlin</text><text x="880" y="790">42.5%</text><text x="790" y="818">Java</text><text x="880" y="818">33.1%</text><text x="790" y="846">C</text><text x="880" y="846">12.7%</text><text x="790" y="874">Others</text><text x="880" y="874">11.7%</text></g>
+<path d="M978 710H1472L1492 730V875L1472 893H978L956 875V730Z" fill="url(#panel)" stroke="#58dca5" stroke-opacity=".8"/>
+<text x="1000" y="750" fill="#63ff8c" font-size="28">♨</text><text x="1045" y="750" fill="#f4fff8" font-family="Arial" font-size="23" font-weight="bold">Contribution Activity</text>
+<text x="1015" y="807" fill="#ffffff" font-family="Arial" font-size="34" font-weight="bold">12k+</text><text x="1015" y="833" fill="#c6e8d4" font-family="Arial" font-size="16">Public contribution events found</text>
+<g fill="#16b94d" opacity=".85"><rect x="1000" y="850" width="12" height="8" rx="1" opacity="0.25"/><rect x="1019" y="850" width="12" height="8" rx="1" opacity="0.55"/><rect x="1038" y="850" width="12" height="8" rx="1" opacity="0.85"/><rect x="1057" y="850" width="12" height="8" rx="1" opacity="0.45"/><rect x="1076" y="850" width="12" height="8" rx="1" opacity="0.75"/><rect x="1095" y="850" width="12" height="8" rx="1" opacity="0.35"/><rect x="1114" y="850" width="12" height="8" rx="1" opacity="0.65"/><rect x="1133" y="850" width="12" height="8" rx="1" opacity="0.25"/><rect x="1152" y="850" width="12" height="8" rx="1" opacity="0.55"/><rect x="1171" y="850" width="12" height="8" rx="1" opacity="0.85"/><rect x="1190" y="850" width="12" height="8" rx="1" opacity="0.45"/><rect x="1209" y="850" width="12" height="8" rx="1" opacity="0.75"/><rect x="1228" y="850" width="12" height="8" rx="1" opacity="0.35"/><rect x="1247" y="850" width="12" height="8" rx="1" opacity="0.65"/><rect x="1266" y="850" width="12" height="8" rx="1" opacity="0.25"/><rect x="1285" y="850" width="12" height="8" rx="1" opacity="0.55"/><rect x="1304" y="850" width="12" height="8" rx="1" opacity="0.85"/><rect x="1323" y="850" width="12" height="8" rx="1" opacity="0.45"/><rect x="1342" y="850" width="12" height="8" rx="1" opacity="0.75"/><rect x="1361" y="850" width="12" height="8" rx="1" opacity="0.35"/><rect x="1380" y="850" width="12" height="8" rx="1" opacity="0.65"/><rect x="1399" y="850" width="12" height="8" rx="1" opacity="0.25"/><rect x="1418" y="850" width="12" height="8" rx="1" opacity="0.55"/><rect x="1437" y="850" width="12" height="8" rx="1" opacity="0.85"/><rect x="1000" y="863" width="12" height="8" rx="1" opacity="0.25"/><rect x="1019" y="863" width="12" height="8" rx="1" opacity="0.55"/><rect x="1038" y="863" width="12" height="8" rx="1" opacity="0.85"/><rect x="1057" y="863" width="12" height="8" rx="1" opacity="0.45"/><rect x="1076" y="863" width="12" height="8" rx="1" opacity="0.75"/><rect x="1095" y="863" width="12" height="8" rx="1" opacity="0.35"/><rect x="1114" y="863" width="12" height="8" rx="1" opacity="0.65"/><rect x="1133" y="863" width="12" height="8" rx="1" opacity="0.25"/><rect x="1152" y="863" width="12" height="8" rx="1" opacity="0.55"/><rect x="1171" y="863" width="12" height="8" rx="1" opacity="0.85"/><rect x="1190" y="863" width="12" height="8" rx="1" opacity="0.45"/><rect x="1209" y="863" width="12" height="8" rx="1" opacity="0.75"/><rect x="1228" y="863" width="12" height="8" rx="1" opacity="0.35"/><rect x="1247" y="863" width="12" height="8" rx="1" opacity="0.65"/><rect x="1266" y="863" width="12" height="8" rx="1" opacity="0.25"/><rect x="1285" y="863" width="12" height="8" rx="1" opacity="0.55"/><rect x="1304" y="863" width="12" height="8" rx="1" opacity="0.85"/><rect x="1323" y="863" width="12" height="8" rx="1" opacity="0.45"/><rect x="1342" y="863" width="12" height="8" rx="1" opacity="0.75"/><rect x="1361" y="863" width="12" height="8" rx="1" opacity="0.35"/><rect x="1380" y="863" width="12" height="8" rx="1" opacity="0.65"/><rect x="1399" y="863" width="12" height="8" rx="1" opacity="0.25"/><rect x="1418" y="863" width="12" height="8" rx="1" opacity="0.55"/><rect x="1437" y="863" width="12" height="8" rx="1" opacity="0.85"/><rect x="1000" y="876" width="12" height="8" rx="1" opacity="0.25"/><rect x="1019" y="876" width="12" height="8" rx="1" opacity="0.55"/><rect x="1038" y="876" width="12" height="8" rx="1" opacity="0.85"/><rect x="1057" y="876" width="12" height="8" rx="1" opacity="0.45"/><rect x="1076" y="876" width="12" height="8" rx="1" opacity="0.75"/><rect x="1095" y="876" width="12" height="8" rx="1" opacity="0.35"/><rect x="1114" y="876" width="12" height="8" rx="1" opacity="0.65"/><rect x="1133" y="876" width="12" height="8" rx="1" opacity="0.25"/><rect x="1152" y="876" width="12" height="8" rx="1" opacity="0.55"/><rect x="1171" y="876" width="12" height="8" rx="1" opacity="0.85"/><rect x="1190" y="876" width="12" height="8" rx="1" opacity="0.45"/><rect x="1209" y="876" width="12" height="8" rx="1" opacity="0.75"/><rect x="1228" y="876" width="12" height="8" rx="1" opacity="0.35"/><rect x="1247" y="876" width="12" height="8" rx="1" opacity="0.65"/><rect x="1266" y="876" width="12" height="8" rx="1" opacity="0.25"/><rect x="1285" y="876" width="12" height="8" rx="1" opacity="0.55"/><rect x="1304" y="876" width="12" height="8" rx="1" opacity="0.85"/><rect x="1323" y="876" width="12" height="8" rx="1" opacity="0.45"/><rect x="1342" y="876" width="12" height="8" rx="1" opacity="0.75"/><rect x="1361" y="876" width="12" height="8" rx="1" opacity="0.35"/><rect x="1380" y="876" width="12" height="8" rx="1" opacity="0.65"/><rect x="1399" y="876" width="12" height="8" rx="1" opacity="0.25"/><rect x="1418" y="876" width="12" height="8" rx="1" opacity="0.55"/><rect x="1437" y="876" width="12" height="8" rx="1" opacity="0.85"/></g>
+<!-- footer -->
+<path d="M44 927H1492" stroke="#36ff90" stroke-opacity=".7"/>
+<text x="62" y="971" fill="#7dffb4" font-family="Arial" font-size="22">♧</text><text x="105" y="971" fill="#f0fff7" font-family="Arial" font-size="19" font-weight="bold">Connect With Me</text>
+<path d="M318 943H573L590 960V990H318Z" fill="url(#panel)" stroke="#6ee9c0"/><text x="342" y="975" fill="#eafff3" font-family="Arial" font-size="18">✈  Telegram  @SeoJunHoX</text>
+<path d="M642 943H897L914 960V990H642Z" fill="url(#panel)" stroke="#6ee9c0"/><text x="665" y="975" fill="#eafff3" font-family="Arial" font-size="18">◉  GitHub  SeoJunHoX</text>
+<path d="M982 943L1002 943H1485L1465 990H962Z" fill="url(#panel)" stroke="#6ee9c0"/><text x="1222" y="974" text-anchor="middle" fill="#eafff3" font-family="Arial" font-size="16" font-style="italic">Open Source  •  Better Android  •  Stronger Community</text>
+<text x="768" y="1015" text-anchor="middle" fill="#a9c7b8" font-family="Arial" font-size="14">© SeoJunHoX  |  Independent Android Development</text>
+</svg>
